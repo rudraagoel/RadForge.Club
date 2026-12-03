@@ -125,13 +125,13 @@ body {
 .info{
   border: 2px solid #c5f359;
   border-radius: 16px; 
-  padding:15px;
+  padding:25px 25px 25px 25px;
     font-family: Fredoka, sans-serif;
     color: #f4f4f4;
     text-align: center;
     text-wrap:wrap;
     white-space: pre-line;
-    max-width: 600px;
+    max-width: 900px;
         backdrop-filter:blur(20px);
 
 }
