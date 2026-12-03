@@ -124,6 +124,7 @@ body {
 }
 .info{
   border: 2px solid #c5f359;
+  border-left: 4px solid #c5f359;
   border-radius: 16px; 
   padding:25px 25px 25px 25px;
     font-family: Fredoka, sans-serif;
