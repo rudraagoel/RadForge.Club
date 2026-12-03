@@ -113,6 +113,15 @@ body {
     
     padding-bottom:55px
 }
+.container{
+  display: flex;
+  flex-direction: column; /* Stacks items vertically; remove for side-by-side */
+  justify-content: center; /* Centers vertically (when column) */
+  align-items: center;     /* Centers horizontally (when column) */
+  min-height: 100vh;       /* Makes the div full screen height */
+  gap: 1rem;               /* Optional: adds space between items */
+  text-align: center;  
+}
 .info{
   border: 2px solid #c5f359;
   border-radius: 16px; 
@@ -122,6 +131,9 @@ body {
     text-align: center;
     text-wrap:wrap;
     white-space: pre-line;
+    max-width: 600px;
+        backdrop-filter:blur(20px);
+
 }
 
 
