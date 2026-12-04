@@ -100,24 +100,63 @@ body {
   gap: 1rem;               /* Optional: adds space between items */
   text-align: center;  
 }
-.info{
-  border: 2px solid #c5f359;
-  border-left: 4px solid #c5f359;
-  border-radius: 16px; 
-  padding:25px 25px 25px 25px;
-    font-family: Fredoka, sans-serif;
-    color: #f4f4f4;
-    text-align: center;
-    text-wrap:wrap;
-    white-space: pre-line;
-    max-width: 900px;
-        backdrop-filter:blur(20px);
 
+
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
 }
+
+.info {
+
+  border: 2px solid transparent;
+  border-left-width: 4px;
+  border-radius: 16px;
+  padding: 25px;
+  font-family: Fredoka, sans-serif;
+  color: #f4f4f4;
+  text-align: center;
+  text-wrap: wrap;
+  white-space: pre-line;
+  max-width: 900px;
+  background-image: 
+    linear-gradient(#16161D, #16161D),
+    linear-gradient(#c5f359, #c5f359);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  transition: box-shadow 0.3s ease;
+}
+
+.info:hover {
+  background-image: 
+    linear-gradient(#16161D, #16161D),
+    conic-gradient(
+      from var(--angle),
+      #c5f359 0%,
+      #c5f359 70%,
+      #ffffff 85%,
+      #ec3750 92%,
+      #c5f359 100%
+    );
+  box-shadow: 0 0 24px rgba(197, 243, 89, 0.35);
+  animation: spin-laser 2.5s linear infinite;
+}
+
+@keyframes spin-laser {
+  to {
+    --angle: 360deg;
+  }
+}
+
+
+
+
 
 
 .scroll-container > * {
   opacity: 0;
+  
   transform: translateY(15px); /* Subtle upward lift (remove if you want pure fade) */
   transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
@@ -125,7 +164,9 @@ body {
 .scroll-container > *.in-view {
   opacity: 1;
   transform: translateY(0);
+
 }
+
 
 .about-us{
   padding-top: 100px;
